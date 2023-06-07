@@ -1,1 +1,2 @@
-...
+
+The selection prompt feature allows you to select text in any app and hit a hotkey to open a prompt with the selected text as the input. No more copying and pasting between apps! Simply select the text, press opt-cmd-space (customizable), and the prompt will open with the selected text as the "subject".
