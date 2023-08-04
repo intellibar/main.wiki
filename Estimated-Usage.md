@@ -1,4 +1,4 @@
-Estimated usage is calculated based on the [public pricing of OpenAI's API](https://openai.com/pricing).
+Estimated usage is calculated based on the [OpenAI's API pricing](https://openai.com/pricing).
 
 The cost of a prompt (or a question) depends on:
 - the model used -- `GPT-4` is much more expensive than `GPT-3.5`
