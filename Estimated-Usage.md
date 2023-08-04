@@ -10,3 +10,7 @@ The "Prompt completion" feature also uses OpenAI API and increases your token us
 - **For less spending** disable it.
 
 [^1]: If you use the APIs outside of IntelliBar, the usage shown in the app won't match what you see on the usage page in your OpenAI account. Also note that the OpenAI Playground also adds to your usage.
+
+<!--
+
+comment
