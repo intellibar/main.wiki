@@ -2,7 +2,7 @@ Estimated usage is calculated based on the OpenAI's [API pricing](https://openai
 
 The cost of a prompt (or a question) depends on:
 - the model used -- `GPT-4` is much more expensive than `GPT-3.5`
-- the length of the current chat so far
+- the length of the current chat
 - the length of the prompt
 - the length of the response
 
