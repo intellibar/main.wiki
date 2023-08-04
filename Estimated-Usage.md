@@ -5,7 +5,7 @@ The estimated usage in IntelliBar makes it easier to keep track of your [API usa
 
 [//]: # (a fact)
 The cost of a prompt (or a question) depends on:
-- the model used -- ex: `GPT-4` is much more expensive than `GPT-3.5` -- see [API pricing](https://openai.com/pricing)
+- the model used -- ex: `GPT-4` is much more expensive than `GPT-3.5` -- see [pricing](https://openai.com/pricing)
 - the length of the current chat
 - the length of the prompt
 - the length of the response
