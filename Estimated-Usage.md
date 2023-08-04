@@ -1,12 +1,14 @@
-OpenAI charges per [token](https://platform.openai.com/docs/introduction/tokens) -- `100` tokens is about `75` words. We count those tokens and multiple them based on the price listed on the [OpenAI Pricing page](https://openai.com/pricing) -- about `$1` per `100,000` words.
+The dollar amount that shows up in the IntelliBar app is an estimate of your spending. It's calculated based on the [public pricing of OpenAI's API](https://openai.com/pricing).
 
-- **For details on your spending** go to [OpenAI Usage](https://platform.openai.com/account/usage) page [^1].
-- **For more control on your spending** set limits at [OpenAI Usage Limits](https://platform.openai.com/account/billing/limits) page.
+The cost of a prompt (or a question) depends on:
+- the model used -- GPT-4 is much more expensive than GPT-3.5
+- the length of the current chat -- the previous prompts and responses in the current chat
+- length of the response
 
-For each question asked, the entire chat up until now + the new question + the answer are counted up by OpenAI as tokens.
-- **For less spending** keep your chats small.
+To reduce spending, it is recommended to keep your chats small and concise.
 
-The "Prompt completion" feature also uses OpenAI API and increases your token usage.
-- **For less spending** disable it.
+Asking the model for a short answer and disabling prompt completions (from Settings) can also help reduce spending, but the biggest factor is the length of the chat context.
 
-[^1]: If you use the APIs outside of IntelliBar, the usage shown in the app won't match what you see on the usage page in your OpenAI account. Also note that the OpenAI Playground also adds to your usage.
+You can see your actual spending on the [OpenAI dashboard](https://platform.openai.com/account/usage) and set a spending cap on the [OpenAI limits page](https://platform.openai.com/account/billing/limits).
+
+Note that the usage displayed in the IntelliBar app may not match what you see on the usage page in your OpenAI account if you use the APIs outside of IntelliBar.
