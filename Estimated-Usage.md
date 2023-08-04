@@ -1,11 +1,12 @@
-The dollar amount that shows up in the IntelliBar app is an estimate of your spending. It's calculated based on the [public pricing of OpenAI's API](https://openai.com/pricing).
+Estimated usage is calculated based on the [public pricing of OpenAI's API](https://openai.com/pricing).
 
 The cost of a prompt (or a question) depends on:
-- the model used -- GPT-4 is much more expensive than GPT-3.5
-- the length of the current chat -- the previous prompts and responses in the current chat
-- length of the response
+- the model used -- `GPT-4` is much more expensive than `GPT-3.5`
+- the length of the current chat so far
+- the length of the prompt
+- the length of the response
 
-To reduce spending, it is recommended to keep your chats small and concise.
+To reduce spending, it is recommended to keep your chats small and concise. That is, when asking about something new, start a new chat. In addition to cutting down on spending, this will also help the model focus better.
 
 Asking the model for a short answer and disabling prompt completions (from Settings) can also help reduce spending, but the biggest factor is the length of the chat context.
 
