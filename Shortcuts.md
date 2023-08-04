@@ -1,0 +1,11 @@
+🚧 work-in-progress 
+
+- `cmd-w` -- close window -- also removes it from dock -- but the app remains open in the menu bar, and the global shortcuts remain available
+- `ctrl-c` cancel
+- `→` (in prompt completions) to accept just a single word
+
+- `swipe left/right` to go to prev/next chat
+- `swipe up/down`  to go to prev/next prompt in current chat
+
+- `opt-click` to copy block
+- `sh-opt-click` to paste block in frontmost app
