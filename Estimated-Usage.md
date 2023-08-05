@@ -14,7 +14,7 @@ The cost of a prompt (or a question) depends on:
 To reduce spending, keep your chats small, ex: for a new topic, start a new chat -- in addition to reducing the cost, this should also improve the quality of the responses.
 
 [//]: # (recommendation)
-We also recommend setting a usage limit in https://platform.openai.com/account/billing/limits to make sure you don't go over budget.
+We also recommend setting a [usage limit](https://platform.openai.com/account/billing/limits) to avoid going over budget.
 
 [//]: # (recommendation) 
 
