@@ -9,3 +9,12 @@
 ## Mouse
 - `opt-click` to copy block
 - `sh-opt-click` to paste block in frontmost app
+
+work-in-progress
+
+| what | this is nuts |
+|------|--------------|
+| ⌘W   | close window |
+|      |              |
+|      |              |
+
