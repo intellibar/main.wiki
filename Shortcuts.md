@@ -11,8 +11,6 @@
 
 Here is the information converted into a Markdown table:
 
-| Shortcut              | Description         |
-|:----------------------|:--------------------|
 | `cmd` + `w`           | Close window *      |
 | `cmd` + `k`           | Command Palette     |
 | `cmd` + `o`           | Search chats        |
@@ -28,14 +26,21 @@ Here is the information converted into a Markdown table:
 
 Here are some shortcuts and their descriptions:
 
-**Global.**
+### Global
 
 Note: these are customizable from Settings.
 
 `shift` + `cmd` + `space` -- Open.
 `opt` + `cmd` + `space` -- Open with Selection.
 
-**Gestures.**
+### Terminal
+
+| Shortcut              | Description         |
+|:----------------------|:--------------------|
+| `esc` or `ctrl` + `c` | Cancel streaming    |
+| `ctrl` + `r`          | Search past prompts |
+
+### Gestures
 
 Use the trackpad to browse the chat history and the current chat.
 
@@ -52,10 +57,6 @@ Use the trackpad to browse the chat history and the current chat.
 |:-----------------------|:-----------------------------|
 | `opt` + `click`        | Copy block                   |
 | `sh` + `opt` + `click` | Paste block in frontmost app |
-
-Here is a simple footnote[^1]. With some additional text after it.
-
-[^1]: My reference.
 
 ---
 
