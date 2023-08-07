@@ -21,7 +21,7 @@ Here is the information converted into a Markdown table:
 | `esc` or `ctrl` + `c` | Cancel streaming    |
 | `ctrl` + `r`          | Search past prompts |
 
-[^1]: Closing the window also removes the app from the dock, but the app remains open in the menu bar.
+* Closing the window also removes the app from the dock, but the app remains open in the menu bar.
 
 [//]: # (- `right arrow` -- &#40;in prompt completions&#41; to accept just a single word)
 
