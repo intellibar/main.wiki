@@ -30,8 +30,10 @@ Here are some shortcuts and their descriptions:
 
 Note: these are customizable from Settings.
 
-`shift` + `cmd` + `space` -- Open.
-`opt` + `cmd` + `space` -- Open with Selection.
+| Shortcut                  | Description          |
+|:--------------------------|:---------------------|
+| `shift` + `cmd` + `space` | Open.                |
+| `opt` + `cmd` + `space`   | Open with Selection. |
 
 ### Terminal
 
