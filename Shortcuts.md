@@ -1,5 +1,6 @@
 [//]: # (using key names instead of symbols, to make it easier to search for them)
 [//]: # (formatting key names as code spans)
+[//]: # (format is: "cmd shc" -- "cmd name" -- "cmd descr")
 
 - `cmd` + `w` -- close window -- also removes it from dock -- but the app remains open in the menu bar, and the global shortcuts remain available
 - `ctrl` + `c` -- cancel streaming
