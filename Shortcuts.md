@@ -4,11 +4,12 @@
 
 - `cmd` + `w` -- close window -- also removes it from dock -- but the app remains open in the menu bar, and the global shortcuts remain available
 - `ctrl` + `c` -- cancel streaming
-- `right arrow` -- (in prompt completions) to accept just a single word
 - `cmd` + `k` -- Command Palette
 - `cmd` + `o` -- Search chats.
 - `cmd` + `n` -- New chat.
 - `cmd` + `,` -- Open Settings.
+
+[//]: # (- `right arrow` -- &#40;in prompt completions&#41; to accept just a single word)
 
 **Global.**
 
