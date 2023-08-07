@@ -13,7 +13,7 @@ Here is the information converted into a Markdown table:
 
 | Shortcut              | Description         |
 |:----------------------|:--------------------|
-| `cmd` + `w`           | Close window `*`      |
+| `cmd` + `w`           | Close window `*`    |
 | `cmd` + `k`           | Command Palette     |
 | `cmd` + `o`           | Search chats        |
 | `cmd` + `n`           | New chat            |
