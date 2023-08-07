@@ -2,8 +2,7 @@
 [//]: # (formatting key names as code spans)
 [//]: # (format is: "cmd shc" -- "cmd name" -- "cmd descr")
 
-
-Here is the information converted into a Markdown table:
+### General
 
 | Shortcut              | Description         |
 |:----------------------|:--------------------|
@@ -16,11 +15,6 @@ Here is the information converted into a Markdown table:
 | `ctrl` + `r`          | Search past prompts |
 
 \* Closing the window also removes the app from the dock, but the app remains open in the menu bar.
-
-[//]: # (- `right arrow` -- &#40;in prompt completions&#41; to accept just a single word)
-
-
-Here are some shortcuts and their descriptions:
 
 ### Global
 
