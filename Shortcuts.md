@@ -9,6 +9,7 @@
 - `swipe up` go to to next prompt in current chat
 - `swipe down` go to previous prompt in current chat
 
+
 ### Mouse
 - `opt-click` to copy block
 - `sh-opt-click` to paste block in frontmost app
