@@ -3,7 +3,7 @@
 ---
 
 - `cmd` + `w` -- close window -- also removes it from dock -- but the app remains open in the menu bar, and the global shortcuts remain available
-- `ctrl` + `c` -- cancel streamingn
+- `ctrl` + `c` -- cancel streaming
 - `right arrow` -- (in prompt completions) to accept just a single word
 
 ## Guestures
