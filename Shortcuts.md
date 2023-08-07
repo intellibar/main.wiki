@@ -9,11 +9,11 @@
 - `swipe up` go to to next prompt in current chat
 - `swipe down` go to previous prompt in current chat
 
-| shortcut        | description                                       |
-|-----------------|----------------------------------------|
-| **Swipe left**  | Go to the next chat                    |
-| **Swipe right** | Go to the previous chat                |
-| **Swipe up**    | Go to the next prompt in the current chat |
+| shortcut        | description                                   |
+|-----------------|-----------------------------------------------|
+| **Swipe left**  | Go to the next chat                           |
+| **Swipe right** | Go to the previous chat                       |
+| **Swipe up**    | Go to the next prompt in the current chat     |
 | **Swipe down**  | Go to the previous prompt in the current chat |
 
 ### Mouse
