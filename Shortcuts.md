@@ -14,9 +14,10 @@
 
 ### Mouse
 
-
-- `opt-click` to copy block
-- `sh-opt-click` to paste block in frontmost app
+| Shortcut               | Action                           |
+|------------------------|----------------------------------|
+| `opt` + `click`        | Copy block                       |
+| `shift` + `opt` + `click` | Paste block in frontmost app     |
 
 ---
 
