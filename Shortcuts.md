@@ -11,15 +11,15 @@
 
 Here is the information converted into a Markdown table:
 
-| Shortcut              | Description                                                                |
-|:----------------------|:---------------------------------------------------------------------------|
-| `cmd` + `w`           | Close window <br>also removes app from dock (app remains open in menu bar) |
-| `cmd` + `k`           | Command Palette                                                            |
-| `cmd` + `o`           | Search chats                                                               |
-| `cmd` + `n`           | New chat                                                                   |
-| `cmd` + `,`           | Open Settings                                                              |
-| `esc` or `ctrl` + `c` | Cancel streaming                                                           |
-| `ctrl` + `r`          | Search past prompts                                                        |
+| Shortcut              | Description                                                                    |
+|:----------------------|:-------------------------------------------------------------------------------|
+| `cmd` + `w`           | Close window[^1] <br>also removes app from dock (app remains open in menu bar) |
+| `cmd` + `k`           | Command Palette                                                                |
+| `cmd` + `o`           | Search chats                                                                   |
+| `cmd` + `n`           | New chat                                                                       |
+| `cmd` + `,`           | Open Settings                                                                  |
+| `esc` or `ctrl` + `c` | Cancel streaming                                                               |
+| `ctrl` + `r`          | Search past prompts                                                            |
 
 [^1]: Closing the window also removes the app from the dock, but the app remains open in the menu bar.
 
