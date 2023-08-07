@@ -4,6 +4,9 @@
 - `cmd` + `w` -- close window -- also removes it from dock -- but the app remains open in the menu bar, and the global shortcuts remain available
 - `ctrl` + `c` -- cancel streaming
 - `right arrow` -- (in prompt completions) to accept just a single word
+- `cmd` + `p` -- Command Palette
+- `cmd` + `o` -- Search chats.
+- 
 
 **Gestures.**
 
@@ -18,10 +21,10 @@ Use the trackpad to browse the chat history and the current chat.
 
 ### Clicks
 
-| Shortcut               | Action                           |
-|------------------------|----------------------------------|
-| `opt` + `click`        | Copy block                       |
-| `shift` + `opt` + `click` | Paste block in frontmost app     |
+| Shortcut                  | Action                       |
+|---------------------------|------------------------------|
+| `opt` + `click`           | Copy block                   |
+| `shift` + `opt` + `click` | Paste block in frontmost app |
 
 ---
 
