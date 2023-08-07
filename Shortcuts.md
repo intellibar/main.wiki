@@ -5,7 +5,7 @@
 - `ctrl` + `c` -- cancel streaming
 - `right arrow` -- (in prompt completions) to accept just a single word
 
-**Gestures.** Use the trackpad to navigate the chat history and the current chat.
+**Gestures.** IntelliBar lets you navigate the chat history and the current chat using gestures.
 
 | Shortcut    | Description                                    |
 |:------------|:-----------------------------------------------|
