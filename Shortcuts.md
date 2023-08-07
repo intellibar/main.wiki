@@ -13,7 +13,8 @@
 
 Note: these are customizable from Settings.
 
-`shift` + 
+`shift` + `cmd` + `space` -- Open.
+`opt` + `cmd` + `space` -- Open with Selection.
 
 **Gestures.**
 
