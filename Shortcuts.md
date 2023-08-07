@@ -12,9 +12,9 @@
 
 work-in-progress
 
-| what | this is nuts |
-|------|--------------|
-| ⌘W   | close window |
-|      |              |
-|      |              |
+|    |              |
+|----|--------------|
+| ⌘W | close window |
+|    |              |
+|    |              |
 
