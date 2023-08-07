@@ -13,7 +13,7 @@ Here is the information converted into a Markdown table:
 
 | Shortcut              | Description         |
 |:----------------------|:--------------------|
-| `cmd` + `w`           | Close window *      |
+| `cmd` + `w`           | Close window `*`      |
 | `cmd` + `k`           | Command Palette     |
 | `cmd` + `o`           | Search chats        |
 | `cmd` + `n`           | New chat            |
@@ -21,7 +21,7 @@ Here is the information converted into a Markdown table:
 | `esc` or `ctrl` + `c` | Cancel streaming    |
 | `ctrl` + `r`          | Search past prompts |
 
-* Closing the window also removes the app from the dock, but the app remains open in the menu bar.
+`*` Closing the window also removes the app from the dock, but the app remains open in the menu bar.
 
 [//]: # (- `right arrow` -- &#40;in prompt completions&#41; to accept just a single word)
 
