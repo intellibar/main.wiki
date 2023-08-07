@@ -31,10 +31,10 @@ Use the trackpad to browse the chat history and the current chat.
 
 ### Clicks
 
-| Shortcut                  | Action                       |
-|---------------------------|------------------------------|
-| `opt` + `click`           | Copy block                   |
-| `shift` + `opt` + `click` | Paste block in frontmost app |
+| Shortcut               | Action                       |
+|------------------------|------------------------------|
+| `opt` + `click`        | Copy block                   |
+| `sh` + `opt` + `click` | Paste block in frontmost app |
 
 ---
 
