@@ -4,6 +4,8 @@
 
 - ⌘W -- close window -- also removes it from dock -- but the app remains open in the menu bar, and the global shortcuts remain available
 - `⌘W` -- close window -- also removes it from dock -- but the app remains open in the menu bar, and the global shortcuts remain available
+- `cmd-w` -- close window -- also removes it from dock -- but the app remains open in the menu bar, and the global shortcuts remain available
+- `cmd` + `w` -- close window -- also removes it from dock -- but the app remains open in the menu bar, and the global shortcuts remain available
 - ⌃C -- cancel streaming
 - → -- (in prompt completions) to accept just a single word
 
@@ -17,9 +19,9 @@
 
 ## As a table
 
-|    |              |
-|----|--------------|
-| ⌘W | close window |
-|    |              |
-|    |              |
+|              |                          |
+|--------------|--------------------------|
+| ⌘W           | close window             |
+|              |                          |
+| what is this | this is nth this is nuts |
 
