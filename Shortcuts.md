@@ -13,6 +13,8 @@
 
 Note: these are customizable from Settings.
 
+`shift` + 
+
 **Gestures.**
 
 Use the trackpad to browse the chat history and the current chat.
