@@ -14,11 +14,12 @@ Here is the information converted into a Markdown table:
 | Shortcut     | Description                                                          |
 |--------------|----------------------------------------------------------------------|
 | `cmd` + `w`  | Close window and remove app from dock (app remains open in menu bar) |
-| `ctrl` + `c` | Cancel streaming                                                     |
 | `cmd` + `k`  | Command Palette                                                      |
 | `cmd` + `o`  | Search chats                                                         |
 | `cmd` + `n`  | New chat                                                             |
 | `cmd` + `,`  | Open Settings                                                        |
+| `ctrl` + `c` | Cancel streaming                                                     |
+| `ctrl` + `r` | Search past prompts                                                  |
 
 [//]: # (- `right arrow` -- &#40;in prompt completions&#41; to accept just a single word)
 
