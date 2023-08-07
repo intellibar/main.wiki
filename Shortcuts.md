@@ -53,6 +53,9 @@ Use the trackpad to browse the chat history and the current chat.
 | `opt` + `click`        | Copy block                   |
 | `sh` + `opt` + `click` | Paste block in frontmost app |
 
+
+
 ---
 
 🚧 work in progress 🚧
+
