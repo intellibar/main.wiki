@@ -11,16 +11,14 @@
 
 Here is the information converted into a Markdown table:
 
-| Shortcut     | Description                              |
-|--------------|------------------------------------------|
-| `cmd` + `w`  | Close window - also removes it from dock |
-|              | The app remains open in the menu bar     |
-|              | Global shortcuts remain available        |
-| `ctrl` + `c` | Cancel streaming                         |
-| `cmd` + `k`  | Command Palette                          |
-| `cmd` + `o`  | Search chats                             |
-| `cmd` + `n`  | New chat                                 |
-| `cmd` + `,`  | Open Settings                            |
+| Shortcut     | Description                                                          |
+|--------------|----------------------------------------------------------------------|
+| `cmd` + `w`  | Close window and remove app from dock (app remains open in menu bar) |
+| `ctrl` + `c` | Cancel streaming                                                     |
+| `cmd` + `k`  | Command Palette                                                      |
+| `cmd` + `o`  | Search chats                                                         |
+| `cmd` + `n`  | New chat                                                             |
+| `cmd` + `,`  | Open Settings                                                        |
 
 [//]: # (- `right arrow` -- &#40;in prompt completions&#41; to accept just a single word)
 
