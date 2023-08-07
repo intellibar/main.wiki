@@ -1,3 +1,7 @@
+🚧 work in progress 🚧
+
+---
+
 - ⌘W -- close window -- also removes it from dock -- but the app remains open in the menu bar, and the global shortcuts remain available
 - ⌃C -- cancel streaming
 - → -- (in prompt completions) to accept just a single word
@@ -10,7 +14,7 @@
 - `opt-click` to copy block
 - `sh-opt-click` to paste block in frontmost app
 
-work-in-progress
+## As a table
 
 |    |              |
 |----|--------------|
