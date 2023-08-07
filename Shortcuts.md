@@ -11,8 +11,7 @@
 | `cmd` + `o`           | Search chats        |
 | `cmd` + `n`           | New chat            |
 | `cmd` + `,`           | Open Settings       |
-| `esc` or `ctrl` + `c` | Cancel streaming    |
-| `ctrl` + `r`          | Search past prompts |
+| `esc` | Cancel streaming    |
 
 \* Closing the window also removes the app from the dock, but the app remains open in the menu bar.
 
