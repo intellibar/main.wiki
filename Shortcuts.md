@@ -2,15 +2,11 @@
 [//]: # (formatting key names as code spans)
 [//]: # (format is: "cmd shc" -- "cmd name" -- "cmd descr")
 
-- `cmd` + `w` -- close window -- also removes it from dock -- but the app remains open in the menu bar, and the global shortcuts remain available
-- `ctrl` + `c` -- cancel streaming
-- `cmd` + `k` -- Command Palette
-- `cmd` + `o` -- Search chats.
-- `cmd` + `n` -- New chat.
-- `cmd` + `,` -- Open Settings.
 
 Here is the information converted into a Markdown table:
 
+| Shortcut               | Description                  |
+|:-----------------------|:-----------------------------|
 | `cmd` + `w`           | Close window *      |
 | `cmd` + `k`           | Command Palette     |
 | `cmd` + `o`           | Search chats        |
