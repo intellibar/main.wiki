@@ -3,9 +3,10 @@
 - `ctrl` + `c` -- cancel streaming
 - `right arrow` -- (in prompt completions) to accept just a single word
 
-## Guestures
-- `swipe left/right` to go to prev/next chat
-- `swipe up/down`  to go to prev/next prompt in current chat
+## Gestures
+- `swipe left` to go to next chat
+- `swipe right` to go to previous chat
+- `swipe up`  to go to prev/next prompt in current chat
 
 ## Mouse
 - `opt-click` to copy block
