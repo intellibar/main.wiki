@@ -12,7 +12,7 @@
 | `Swipe up`    | Go to the next prompt in the current chat.     |
 | `Swipe down`  | Go to the previous prompt in the current chat. |
 
-### Mouse
+### Clicks
 
 | Shortcut               | Action                           |
 |------------------------|----------------------------------|
