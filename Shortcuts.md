@@ -5,7 +5,7 @@
 - `ctrl` + `c` -- cancel streaming
 - `right arrow` -- (in prompt completions) to accept just a single word
 
-### Gestures
+**Gestures.** Use the trackpad to navigate the chat history and the current chat.
 
 | Shortcut    | Description                                    |
 |:------------|:-----------------------------------------------|
