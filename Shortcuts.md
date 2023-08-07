@@ -1,6 +1,6 @@
-- `cmd-w` -- close window -- also removes it from dock -- but the app remains open in the menu bar, and the global shortcuts remain available
-- `ctrl-c` cancel
-- `→` (in prompt completions) to accept just a single word
+- ⌘W -- close window -- also removes it from dock -- but the app remains open in the menu bar, and the global shortcuts remain available
+- ⌃C -- cancel streaming
+- → -- (in prompt completions) to accept just a single word
 
 ## Guestures
 - `swipe left/right` to go to prev/next chat
