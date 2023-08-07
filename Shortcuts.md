@@ -6,7 +6,7 @@
 - `right arrow` -- (in prompt completions) to accept just a single word
 - `cmd` + `p` -- Command Palette
 - `cmd` + `o` -- Search chats.
-- 
+
 
 **Gestures.**
 
