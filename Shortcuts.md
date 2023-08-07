@@ -4,8 +4,10 @@
 - `right arrow` -- (in prompt completions) to accept just a single word
 
 ## Gestures
-- `swipe left`/`right` to go to next/previous chat
-- `swipe up/down` to to next/previous prompt in current chat
+- `swipe left` go to next chat
+- `swipe right` go to previous chat
+- `swipe up` go to to next prompt in current chat
+- `swipe down` go to previous prompt in current chat
 
 ## Mouse
 - `opt-click` to copy block
