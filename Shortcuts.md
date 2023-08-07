@@ -4,6 +4,7 @@
 
 - ⌘W -- close window -- also removes it from dock -- but the app remains open in the menu bar, and the global shortcuts remain available
 - **⌘W** -- close window -- also removes it from dock -- but the app remains open in the menu bar, and the global shortcuts remain available
+- <kbd>cmd</kbd> + <kbd>w</kbd> -- close window -- also removes it from dock -- but the app remains open in the menu bar, and the global shortcuts remain available
 - `⌘W` -- close window -- also removes it from dock -- but the app remains open in the menu bar, and the global shortcuts remain available
 - `cmd-w` -- close window -- also removes it from dock -- but the app remains open in the menu bar, and the global shortcuts remain available
 - `cmd` + `w` -- close window -- also removes it from dock -- but the app remains open in the menu bar, and the global shortcuts remain available
@@ -24,7 +25,6 @@
 
 |              |                          |
 |--------------|--------------------------|
-| ⌘W           | close window             |
+| ⌘W           | window                   |
 |              |                          |
 | what is this | this is nth this is nuts |
-
