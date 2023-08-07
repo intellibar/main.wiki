@@ -7,7 +7,10 @@
 - `cmd` + `p` -- Command Palette
 - `cmd` + `o` -- Search chats.
 - `cmd` + `n` -- New chat.
-- 
+
+**Global.**
+
+Note: these are customizable from Settings
 
 **Gestures.**
 
