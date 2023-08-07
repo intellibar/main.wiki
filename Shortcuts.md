@@ -9,6 +9,8 @@
 - `cmd` + `n` -- New chat.
 - `cmd` + `,` -- Open Settings.
 
+
+
 [//]: # (- `right arrow` -- &#40;in prompt completions&#41; to accept just a single word)
 
 **Global.**
