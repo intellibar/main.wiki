@@ -1,6 +1,3 @@
-🚧 work in progress 🚧
-
----
 
 - `cmd` + `w` -- close window -- also removes it from dock -- but the app remains open in the menu bar, and the global shortcuts remain available
 - `ctrl` + `c` -- cancel streaming
@@ -14,10 +11,6 @@
 - `opt-click` to copy block
 - `sh-opt-click` to paste block in frontmost app
 
-## As a table
+---
 
-|              |                          |
-|--------------|--------------------------|
-| ⌘W           | window                   |
-|              |                          |
-| what is this | this is nth this is nuts |
+🚧 work in progress 🚧
