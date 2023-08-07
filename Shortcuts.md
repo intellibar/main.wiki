@@ -5,12 +5,12 @@
 
 ### Gestures
 
-| Shortcut      | Description                                    |
-|:--------------|:-----------------------------------------------|
-| `Swipe left`  | Go to the next chat in history.                |
-| `Swipe right` | Go to the previous chat in history.            |
-| `Swipe up`    | Go to the next prompt in the current chat.     |
-| `Swipe down`  | Go to the previous prompt in the current chat. |
+| Shortcut    | Description                                    |
+|:------------|:-----------------------------------------------|
+| Swipe left  | Go to the next chat in history.                |
+| Swipe right | Go to the previous chat in history.            |
+| Swipe up    | Go to the next prompt in the current chat.     |
+| Swipe down  | Go to the previous prompt in the current chat. |
 
 ### Clicks
 
