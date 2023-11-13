@@ -1,11 +1,14 @@
-IntelliBar sends your questions to the ChatGPT API and nobody else, not even us.
+IntelliBar sends your questions to the ChatGPT API and nobody else. 
 
-Here are the only request it sends to us:
-- Check for updates request, a few times a day.
-- Activation request on activating a license.
-- Usage request that includes app and OS versions, settings, and use count for certain features.
+Your chats are stored locally on your device and are never sent to us.
 
-Here's an example of of the data that gets sent:
+Here are the only requests that IntelliBar sends to us:
+
+- Check for updates requests a few times a day.
+- Activation requests on activating a license.
+- Usage requests that include app and OS versions, settings, and use count for certain features.
+
+Here's an example of the data that gets sent in usage requests:
 
 ```json5
 {
