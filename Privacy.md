@@ -1,4 +1,4 @@
-IntelliBar sends your questions to the ChatGPT API and nobody else. Your chats are stored locally on your device and are never sent to us.
+IntelliBar sends your questions to the ChatGPT API and nobody else — your questions are never sent to us.
 
 Here are the only requests that IntelliBar sends to us:
 
