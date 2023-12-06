@@ -2,7 +2,7 @@ work-in-progress
 
 ### Ask
 
-That's the command at 💭 → Ask...
+This is about the command at 💭 → Ask...
 
 - `⌘Enter` to send to `GPT-4` instead of `GPT-3.5`
 - `Space` to switch to `voice input` mode
