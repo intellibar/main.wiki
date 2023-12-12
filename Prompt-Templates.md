@@ -1,2 +1,0 @@
-
-Prompt Templates allows you to select a folder containing markdown or text files and use them as templates. These templates are inserted at the end of the prompt. Typing `/` (like in Notion) shows you list of templates to choose from.
