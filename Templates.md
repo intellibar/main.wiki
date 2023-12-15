@@ -12,15 +12,10 @@ Use `code spans` to highlight key phrases.
 The question:
 ```
 
-You can also set properties like this:
+You can also add this at the top of a template to make sure responses use `GPT-4`:
 
 ```md
 ---
 model: gpt-4
 ---
-This is an question about macOS.
-I need a short answer that assumes a high level of familiarity with the subject.
-Use `code spans` to highlight key phrases.
-
-The question:
 ```
