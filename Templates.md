@@ -12,11 +12,7 @@ Use `code spans` to highlight key phrases.
 The question:
 ```
 
-## Properties
-
-You can also specify properties.
-
-For example, we can update the template above to instruct it to always use `GPT-4`:
+You can also set properties like this:
 
 ```md
 ---
