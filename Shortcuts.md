@@ -2,17 +2,6 @@
 [//]: # (formatting key names as code spans)
 [//]: # (format is: "cmd shc" -- "cmd name" -- "cmd descr")
 
-### General
-
-| Shortcut    | Description      |
-|:------------|:-----------------|
-| `cmd` + `w` | Close window     |
-| `cmd` + `k` | Command Palette  |
-| `cmd` + `o` | Search chats     |
-| `cmd` + `n` | New chat         |
-| `cmd` + `,` | Open Settings    |
-| `esc`       | Cancel streaming |
-
 ### Global
 
 Note: these are customizable from Settings.
@@ -22,6 +11,14 @@ Note: these are customizable from Settings.
 | `shift` + `cmd` + `space` | Open.                |
 | `opt` + `cmd` + `space`   | Open with Selection. |
 
+### Ask
+
+This is about the command at 💭 → Ask...
+
+- `⌘Enter` to send to `GPT-4` instead of `GPT-3.5`
+- `Space` to switch to `voice input` mode
+- `⌃R` to reuse a past prompt
+
 ### Terminal
 
 | Shortcut              | Description         |
@@ -29,16 +26,14 @@ Note: these are customizable from Settings.
 | `esc` or `ctrl` + `c` | Cancel streaming    |
 | `ctrl` + `r`          | Search past prompts |
 
-### Gestures
+### Swipes
 
 Use the trackpad to browse the chat history and the current chat.
 
-| Shortcut    | Description                                    |
-|:------------|:-----------------------------------------------|
-| Swipe left  | Go to the next chat in history.                |
-| Swipe right | Go to the previous chat in history.            |
-| Swipe up    | Go to the next prompt in the current chat.     |
-| Swipe down  | Go to the previous prompt in the current chat. |
+| Shortcut    | Description |
+|:------------|:------------|
+| Swipe left  | Go back.    |
+| Swipe right | Go forward. |
 
 ### Clicks
 
@@ -50,4 +45,3 @@ Use the trackpad to browse the chat history and the current chat.
 ---
 
 🚧 work in progress 🚧
-
