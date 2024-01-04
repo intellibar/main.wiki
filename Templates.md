@@ -12,6 +12,12 @@ Use `code spans` to highlight key phrases.
 The question:
 ```
 
+## Placeholders
+
+You can use {selection} and {argument} placeholders in your templates. These will be replaced with the current selection and the text after the template name.
+
+## Properties
+
 You can also add this at the top of a template to make sure responses use `GPT-4`:
 
 ```md
