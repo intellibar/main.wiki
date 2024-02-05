@@ -14,7 +14,7 @@ The question:
 
 ## Placeholders
 
-You can use {selection} and {argument} placeholders in your templates. These will be replaced with the current selection and the text after the template name.
+You can use `{selection}` and `{argument}` placeholders in your templates. These will be replaced with the current selection and the text after the template name.
 
 ## Properties
 
